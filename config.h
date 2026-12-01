@@ -112,6 +112,16 @@ static const char *dmenucmd[] = { "dmenu_run", "-m", dmenumon, "-fn", dmenufont,
 static const char *termcmd[]  = {"kitty", NULL };
 #include "movestack.c"
 static const char *flame[] = {"flameshot", "gui", NULL };
+static const char *browser1cmd[] = { "chromium", NULL };
+static const char *browser2cmd[] = { "brave", NULL };
+static const char *spotifycmd[] = { "spotify", "--disable-gpu"};
+
+Autostarttag autostarttaglist[] = {
+	{.cmd = browser1cmd, .tags = 1 << 0},
+	{.cmd = browser2cmd, .tags = 1 << 1},
+	{.cmd = spotifycmd, .tags = 1 << 2},
+	{.cmd = NULL, .tags = 0},
+};
 
 static const Key keys[] = {
 	/* modifier                     key        function        argument */
